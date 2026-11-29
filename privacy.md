@@ -10,7 +10,7 @@ Invariant runs on Atlassian Forge and stores its data in Forge storage. The app'
 
 ## 2. Data read from Jira and Confluence
 
-- **Jira configuration:** projects, workflows, statuses, transition rules, permission schemes, project roles, issue security levels, groups and their members, field names and resolutions.
+- **Jira configuration:** projects, workflows, statuses, transition rules, permission schemes, project roles, issue security levels, groups and their members, field names and resolutions. For accounts that a role, a permission, a rule or the project lead names directly, and for the person running a scan where no group listing includes them, a scan also reads the account's type (person, app or portal customer) and display name.
 - **Jira work items**, for the issue panel and the workflow validator: key, status, security level, assignee, reporter, creator, project, links to Confluence pages, and change history. Change history can contain earlier field values; it is processed in memory and not stored. Invariant does not request summaries, descriptions, comments or attachments.
 - **Confluence**, where the app has access: page titles, space identifiers, restriction states and space permissions. It does not read page content.
 
@@ -26,7 +26,7 @@ What it reads this way is used for that one decision and is not saved. If the ap
 ## 3. Personal data stored
 
 - **For everyone who opens the app's admin or project page, or loads a model through Rovo or MCP:** your Atlassian account ID, as the label of your own working copy and in a register used for privacy reporting. This applies even if you only view a built-in example. Viewing the issue panel alone does not store it.
-- **After a live scan:** account IDs, display names, group memberships, project roles, and inferred contractor and clearance flags for people in the scanned configuration, in the working data of the person who scanned. The inferences come from group names and account types and can be wrong.
+- **After a live scan:** account IDs, display names, group memberships, project roles, and inferred contractor and clearance flags for the people and app accounts in the scanned configuration and for the person who ran the scan, with a label on app accounts and on people who appear only as readers of a linked page. This is kept in the working data of the person who scanned. The inferences come from group names and account types and can be wrong.
 - **After a Jira administrator's complete scan:** the same model is saved per project. The workflow validator and issue panel use it.
 
 Built-in examples contain invented people.
