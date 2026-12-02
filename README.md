@@ -1,6 +1,7 @@
-# Invariant: privacy and support
+# Invariant: privacy, support and testing guide
 
 Public pages for **Invariant**, an app for Atlassian Jira built by an independent developer.
 
 - [Privacy Policy](privacy.md)
 - [Support and Security](support.md)
+- [Judge testing guide](judge-guide.md)
