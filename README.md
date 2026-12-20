@@ -5,3 +5,4 @@ Public pages for **Invariant**, an app for Atlassian Jira built by an independen
 - [Privacy Policy](privacy.md)
 - [Support and Security](support.md)
 - [Judge testing guide](judge-guide.md)
+- [MCP agent skill (SKILL.md)](SKILL.md)
